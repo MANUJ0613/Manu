@@ -1,5 +1,6 @@
 {
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "last_scan": "2026-12-17T20:49:38.000582+00:00",
   "pack_id_max": 772,
   "pack_roll": 241,
@@ -7,6 +8,11 @@
   "last_scan": "2026-12-18T02:22:47.139894+00:00",
   "pack_id_max": 752,
   "pack_roll": 361,
+>>>>>>> Stashed changes
+=======
+  "last_scan": "2026-12-18T07:55:57.407185+00:00",
+  "pack_id_max": 777,
+  "pack_roll": 721,
 >>>>>>> Stashed changes
   "seen": {
     "https://www.micromania.fr/p/architect-life-a-house-design-simulator-148846.html#new": 19.99,
